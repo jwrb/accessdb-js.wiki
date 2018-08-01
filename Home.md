@@ -1,15 +1,15 @@
-**ACCESSdb** is a JavaScript library used to dynamically connect to and query _locally available_ Microsoft Access database files within Internet Explorer. All you need is an .mdb file; Access does not even need to be installed! All of the SQL queries available in Access can be executed on the fly, including SELECTs, INSERTs, UPDATEs, and JOINs. Results are output in several customizable formats including JSON, XML, and HTML.
+**ACCESSdb** is a JavaScript library used to dynamically connect to and query _locally available_ Microsoft Access database files within Internet Explorer. All you need is an .accdb file; Access does not even need to be installed! All of the SQL queries available in Access can be executed on the fly, including SELECTs, INSERTs, UPDATEs, and JOINs. Results are output in several customizable formats including JSON, XML, and HTML.
 
 ## Connecting to a Database
 
-To create a new database connection, use the ACCESSdb contructor to create a new instance of the **ACCESSdb** object, passing a string containing the path to the Access .mdb file. (Make sure to double up on the backslashes!):
+To create a new database connection, use the ACCESSdb contructor to create a new instance of the **ACCESSdb** object, passing a string containing the path to the Access .accdb file. (Make sure to double up on the backslashes!):
 
-<pre>         var myDB = new ACCESSdb("C:\\dbfile.mdb");
+<pre>         var myDB = new ACCESSdb("C:\\dbfile.accdb");
       </pre>
 
 To see warning popups for database errors, add the optional **showErrors** parameter:
 
-<pre>         var myDB = new ACCESSdb("C:\\dbfile.mdb", {showErrors:true});
+<pre>         var myDB = new ACCESSdb("C:\\dbfile.accdb", {showErrors:true});
       </pre>
 
 ## Running a Query
